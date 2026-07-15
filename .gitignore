@@ -1,0 +1,17 @@
+# Environment variables — never commit API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Agent workspace (local files written by the agent)
+workspace/
+
+# Streamlit
+.streamlit/
